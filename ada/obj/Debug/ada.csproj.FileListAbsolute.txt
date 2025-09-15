@@ -1,0 +1,8 @@
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\bin\Debug\ada.exe.config
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\bin\Debug\ada.exe
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\bin\Debug\ada.pdb
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\obj\Debug\ada.csproj.AssemblyReference.cache
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\obj\Debug\ada.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\obj\Debug\ada.exe
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\obj\Debug\ada.pdb
+C:\Users\UPN\Pictures\Semana4Funciones\ada\ada\obj\Debug\ada.exe.config
